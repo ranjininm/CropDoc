@@ -1,0 +1,49 @@
+{
+  "treatments": [
+    {
+      "disease_id": "D001", "crop": "Tomato", "problem_name": "Early blight", "cause_type": "fungal", "plant_part_affected": "leaves; stem; fruit",
+      "symptoms": ["Brown spots with ring marks like a target on older lower leaves", "Lower leaves turn yellow, dry up and fall", "Dark sunken spots near the stem end of fruit"],
+      "favourable_conditions": "Warm, humid weather with dew", "severity": "medium",
+      "immediate_steps": "Remove and burn affected lower leaves; avoid overhead watering; stake plants off the ground",
+      "treatment_options": "Protective fungicide spray with mancozeb or chlorothalonil as per state recommendation",
+      "prevention": "Rotate with non-solanaceous crops; use healthy seedlings; mulch to stop soil splash",
+      "call_expert_when": "Spots spread to fruits or most leaves are affected", "look_alike_of": "D005"
+    },
+    {
+      "disease_id": "D002", "crop": "Tomato", "problem_name": "Late blight", "cause_type": "fungal", "plant_part_affected": "leaves; stem; fruit",
+      "symptoms": ["Large dark greasy-looking patches on leaves that spread fast", "White fuzzy growth under leaves on damp mornings", "Hard brown patches on fruit"],
+      "favourable_conditions": "Cool, cloudy, wet weather", "severity": "high",
+      "immediate_steps": "Remove infected plants quickly; stop overhead irrigation; avoid moving through wet plants",
+      "treatment_options": "Fungicide such as metalaxyl plus mancozeb or cymoxanil plus mancozeb as per state recommendation",
+      "prevention": "Use tolerant varieties; keep good spacing and drainage",
+      "call_expert_when": "More than a few plants show patches within days", "look_alike_of": "D001"
+    },
+    {
+      "disease_id": "D006", "crop": "Paddy", "problem_name": "Blast", "cause_type": "fungal", "plant_part_affected": "leaves; neck; panicle",
+      "symptoms": ["Diamond or eye-shaped spots with a grey centre on leaves", "Neck of the panicle turns brown and breaks", "Whitish empty grains"],
+      "favourable_conditions": "Cool nights, high humidity, excess nitrogen", "severity": "high",
+      "immediate_steps": "Stop extra nitrogen; keep the field water level steady",
+      "treatment_options": "Fungicide such as tricyclazole as per state recommendation",
+      "prevention": "Use resistant varieties; balanced nitrogen; treat seed",
+      "call_expert_when": "Neck rot is visible in many panicles", "look_alike_of": "D010"
+    },
+    {
+      "disease_id": "D012", "crop": "Maize", "problem_name": "Turcicum leaf blight", "cause_type": "fungal", "plant_part_affected": "leaves",
+      "symptoms": ["Long cigar-shaped grey-green spots on leaves", "Spots join and leaves dry from the tip", "Plants look burnt in patches"],
+      "favourable_conditions": "Cool, humid weather with dew", "severity": "medium",
+      "immediate_steps": "Remove badly affected leaves in small plots",
+      "treatment_options": "Mancozeb spray as per state recommendation",
+      "prevention": "Resistant hybrids; crop rotation; clear field residue",
+      "call_expert_when": "Upper leaves are affected before tasseling", "look_alike_of": "D013"
+    },
+    {
+      "disease_id": "D027", "crop": "Tomato", "problem_name": "Septoria leaf spot", "cause_type": "fungal", "plant_part_affected": "leaves",
+      "symptoms": ["Many small round spots with grey-white centres and dark borders on lower leaves", "Tiny black dots visible in the centre of older spots", "Leaves turn yellow, dry and fall from the bottom upward"],
+      "favourable_conditions": "Cool, wet weather with long leaf wetness", "severity": "medium",
+      "immediate_steps": "Remove infected lower leaves; avoid working in the wet field; stake plants",
+      "treatment_options": "Protective spray such as chlorothalonil or mancozeb as per state recommendation",
+      "prevention": "Crop rotation; use drip instead of overhead water; clear plant debris after harvest",
+      "call_expert_when": "Most lower leaves are lost before fruit set", "look_alike_of": "D001"
+    }
+  ]
+}

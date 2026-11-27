@@ -1,0 +1,588 @@
+{
+ "symptom_vocabulary": {
+  "brown_spots": "Brown or tan leaf spots",
+  "concentric_rings": "Spots with concentric ring (target) pattern",
+  "yellow_halo": "Yellow halo around spots",
+  "water_soaked_lesions": "Water-soaked, greasy-looking lesions",
+  "white_powder": "White powdery coating on leaves",
+  "orange_pustules": "Orange/rust-coloured pustules",
+  "small_circular_spots": "Numerous small circular spots with dark borders",
+  "dark_specks_in_spots": "Tiny dark specks inside spots",
+  "lower_leaves_first": "Starts on older/lower leaves",
+  "rapid_spread_wet_weather": "Rapid spread in cool, wet or humid weather",
+  "white_fuzzy_growth": "White fuzzy growth on leaf underside",
+  "fruit_lesions": "Lesions on fruit",
+  "stem_lesions": "Dark lesions on stems",
+  "diamond_lesions": "Diamond/spindle-shaped lesions with grey centres",
+  "cigar_lesions": "Long cigar-shaped grey-green lesions",
+  "leaf_curling": "Leaf curling or distortion",
+  "wilting": "Wilting",
+  "leaf_drop": "Leaf yellowing and drop",
+  "angular_spots": "Small angular, dark, greasy spots",
+  "scabby_raised_spots": "Raised, scabby spots"
+ },
+ "diseases": [
+  {
+   "id": "early_blight",
+   "name": "Early Blight",
+   "crops": [
+    "tomato",
+    "potato"
+   ],
+   "symptoms": {
+    "brown_spots": 3,
+    "concentric_rings": 4,
+    "yellow_halo": 2,
+    "lower_leaves_first": 2,
+    "stem_lesions": 1,
+    "fruit_lesions": 1
+   },
+   "excludes": [
+    "white_fuzzy_growth",
+    "water_soaked_lesions"
+   ],
+   "immediate": [
+    "Remove the most affected lower leaves and take them out of the field in a bag. Do not leave them on the ground.",
+    "Stop overhead watering. Water at the base and in the morning so leaves dry quickly.",
+    "Do not handle plants while foliage is wet, and clean tools and hands after working in affected rows."
+   ],
+   "prevention": [
+    "Rotate away from tomato, potato and other nightshades for 2\u20133 years.",
+    "Use certified disease-free seed and transplants.",
+    "Remove and destroy crop debris after harvest and control volunteer plants and nightshade weeds.",
+    "Choose varieties with some tolerance where available."
+   ],
+   "sources": [
+    {
+     "name": "UC IPM (University of California)",
+     "url": "https://ipm.ucanr.edu"
+    },
+    {
+     "name": "Cornell Cooperative Extension / Vegetable MD Online",
+     "url": "https://www.vegetables.cornell.edu"
+    }
+   ],
+   "about": "A fungal disease (Alternaria solani) that causes target-like leaf spots, usually on older leaves first, and can spread to stems and fruit. It reduces yield mainly by killing leaves early, so protecting new growth matters most.",
+   "favoured": "Warm weather (roughly 24\u201329 \u00b0C) with alternating wet and dry spells, heavy dews, and plants stressed by low nitrogen, drought or heavy fruit load.",
+   "confirm": [
+    "Look for brown spots with concentric rings, like a target, often with a yellow zone around them.",
+    "Check lower and older leaves first; early blight rarely starts at the top of the plant.",
+    "Late blight and bacterial spot look different: greasy, water-soaked patches and fuzzy white growth point away from early blight."
+   ],
+   "cultural": [
+    "Stake or prune so air moves through the canopy and lower leaves stay off the soil.",
+    "Mulch under plants to reduce soil splash, which carries spores upward.",
+    "Correct nutrition and watering stress. Under-fed or drought-stressed plants develop the disease faster."
+   ],
+   "options": [
+    "Protectant fungicides containing chlorothalonil, mancozeb or copper are commonly labelled for early blight. They protect healthy tissue and work best applied before or at the first spots.",
+    "Strobilurin (e.g. azoxystrobin) or other systemic products are also used. Rotate between different fungicide groups to slow resistance.",
+    "Check which products are registered for your crop and country, and follow the label for rate, interval, protective clothing and days before harvest."
+   ],
+   "avoid": [
+    "Do not spray only after the disease is widespread; fungicides slow it but cannot restore dead tissue.",
+    "Do not repeat the same fungicide group every time."
+   ],
+   "monitor": [
+    "Check 10\u201320 plants across the field every 3\u20134 days.",
+    "Watch whether new top leaves are getting spots. Spread to new growth means the current control is not enough.",
+    "Note any stem lesions near the soil or fruit spots near the stem end."
+   ],
+   "escalate": [
+    "Spots reach the upper canopy within a week despite treatment.",
+    "Stems are girdled or fruit is affected.",
+    "Symptoms do not match the description above."
+   ]
+  },
+  {
+   "id": "late_blight",
+   "name": "Late Blight",
+   "crops": [
+    "tomato",
+    "potato"
+   ],
+   "symptoms": {
+    "water_soaked_lesions": 4,
+    "white_fuzzy_growth": 4,
+    "rapid_spread_wet_weather": 4,
+    "stem_lesions": 2,
+    "fruit_lesions": 2,
+    "brown_spots": 1
+   },
+   "excludes": [
+    "concentric_rings"
+   ],
+   "immediate": [
+    "Act the same day. Remove and bag severely infected plants; do not compost them.",
+    "Alert neighbouring growers, since spores spread by wind.",
+    "Avoid working in wet crops and wash hands, tools and boots after leaving the affected area."
+   ],
+   "prevention": [
+    "Plant certified, disease-free seed potatoes and healthy transplants.",
+    "Choose resistant varieties where available.",
+    "Use local blight forecasts or advisories if offered, and begin protection before conditions turn wet.",
+    "Remove volunteer potatoes and rotate crops."
+   ],
+   "sources": [
+    {
+     "name": "UC IPM (University of California)",
+     "url": "https://ipm.ucanr.edu"
+    },
+    {
+     "name": "Cornell Cooperative Extension / Vegetable MD Online",
+     "url": "https://www.vegetables.cornell.edu"
+    }
+   ],
+   "about": "A fast-moving disease caused by an oomycete (Phytophthora infestans). It produces large, greasy dark patches on leaves, stems and fruit and can destroy a crop in days when conditions suit it.",
+   "favoured": "Cool (10\u201325 \u00b0C), wet or very humid weather, long leaf wetness, fog or heavy dew. Spores travel on wind and rain between fields.",
+   "confirm": [
+    "Check the underside of an affected leaf early in the morning for soft, white fuzzy growth at the edge of the lesion.",
+    "Lesions are large, water-soaked and dark, often with a pale green edge. They spread quickly over 1\u20132 days.",
+    "Dark, firm brown patches on tomato fruit, or brown rot in potato tubers, support the diagnosis."
+   ],
+   "cultural": [
+    "Reduce leaf wetness: water at the base, early in the day, and keep canopies open.",
+    "For potatoes, cut and remove infected haulm and delay harvest until the tubers' skin is set, to limit tuber infection.",
+    "Destroy cull piles and volunteer plants that can carry the disease."
+   ],
+   "options": [
+    "Protectant fungicides (copper, mancozeb, chlorothalonil) are used on healthy foliage before infection.",
+    "Fungicides with specific anti-oomycete action are also available. Ask your local extension office which products are registered and still effective in your region, as resistance exists for some groups.",
+    "Under conditions favouring late blight, spray intervals are short. Follow the label and local advice for timing, and never exceed label limits."
+   ],
+   "avoid": [
+    "Do not delay: waiting a few days can cost the crop.",
+    "Do not move infected plant material between fields or compost it.",
+    "Do not rely on a single product; rotate groups."
+   ],
+   "monitor": [
+    "Inspect the crop daily while weather stays cool and wet.",
+    "Check leaf undersides at dawn for white growth.",
+    "Check stems and fruit; lesions there mean the infection is advanced."
+   ],
+   "escalate": [
+    "Report suspected late blight to your local agricultural office or extension service.",
+    "Spread continues after protective treatment, or tubers/fruit are affected."
+   ]
+  },
+  {
+   "id": "septoria_leaf_spot",
+   "name": "Septoria Leaf Spot",
+   "crops": [
+    "tomato"
+   ],
+   "symptoms": {
+    "small_circular_spots": 4,
+    "dark_specks_in_spots": 4,
+    "lower_leaves_first": 3,
+    "yellow_halo": 2,
+    "leaf_drop": 2,
+    "rapid_spread_wet_weather": 2
+   },
+   "excludes": [
+    "fruit_lesions",
+    "white_fuzzy_growth"
+   ],
+   "immediate": [
+    "Remove spotted lower leaves and dispose of them away from the crop.",
+    "Switch to watering at the base and avoid wetting the foliage.",
+    "Avoid handling plants when leaves are wet."
+   ],
+   "prevention": [
+    "Rotate away from tomato for at least 2 years.",
+    "Remove crop debris after harvest and control nightshade weeds.",
+    "Use clean seed and transplants.",
+    "Drip irrigate and mulch."
+   ],
+   "sources": [
+    {
+     "name": "University of Minnesota Extension",
+     "url": "https://extension.umn.edu"
+    },
+    {
+     "name": "Cornell Cooperative Extension / Vegetable MD Online",
+     "url": "https://www.vegetables.cornell.edu"
+    }
+   ],
+   "about": "A fungal disease (Septoria lycopersici) of tomato that forms many small, round spots on leaves. Heavy infection strips lower leaves, exposing fruit to sunscald and lowering yield.",
+   "favoured": "Warm, humid conditions with frequent rain or overhead irrigation. Spores splash up from soil and residue onto lower leaves.",
+   "confirm": [
+    "Look for many small circular spots (about 2\u20135 mm) with grey or tan centres and dark borders.",
+    "With a hand lens, tiny black dots may be visible in the middle of older spots.",
+    "Spots start on the lowest leaves and usually do not affect fruit, which helps separate it from bacterial spot."
+   ],
+   "cultural": [
+    "Stake or cage plants and prune for airflow.",
+    "Mulch beneath plants to stop soil splashing onto leaves.",
+    "Keep plants growing steadily with even watering and balanced feeding."
+   ],
+   "options": [
+    "Protectant fungicides containing chlorothalonil, mancozeb or copper are commonly labelled for Septoria leaf spot. Start at first symptoms and repeat at label intervals.",
+    "Rotate fungicide groups if several applications are needed.",
+    "Confirm registration for your crop and region and follow label rates and pre-harvest intervals."
+   ],
+   "avoid": [
+    "Do not leave removed leaves under the plants.",
+    "Do not work through the crop when it is wet."
+   ],
+   "monitor": [
+    "Check lower leaves every 3\u20134 days.",
+    "Confirm that new leaves above remain clean.",
+    "Watch for sunscald on fruit if many leaves have been lost."
+   ],
+   "escalate": [
+    "Spots reach the upper canopy despite sanitation and treatment.",
+    "Fruit shows spots, which suggests a different disease."
+   ]
+  },
+  {
+   "id": "bacterial_spot",
+   "name": "Bacterial Leaf Spot",
+   "crops": [
+    "tomato",
+    "pepper",
+    "capsicum"
+   ],
+   "symptoms": {
+    "angular_spots": 4,
+    "water_soaked_lesions": 3,
+    "scabby_raised_spots": 3,
+    "yellow_halo": 2,
+    "fruit_lesions": 3,
+    "rapid_spread_wet_weather": 3
+   },
+   "excludes": [
+    "concentric_rings",
+    "white_powder"
+   ],
+   "immediate": [
+    "Avoid touching plants when wet. Bacteria spread easily on hands and tools.",
+    "Remove and destroy heavily infected plants and keep plant debris away from healthy rows.",
+    "Switch to drip irrigation or water at the base, early in the day."
+   ],
+   "prevention": [
+    "Use certified clean seed and transplants.",
+    "Rotate with non-host crops for at least a year.",
+    "Remove debris after harvest and control volunteer plants.",
+    "Choose tolerant varieties where available."
+   ],
+   "sources": [
+    {
+     "name": "UC IPM (University of California)",
+     "url": "https://ipm.ucanr.edu"
+    },
+    {
+     "name": "University of Minnesota Extension",
+     "url": "https://extension.umn.edu"
+    }
+   ],
+   "about": "A bacterial disease (Xanthomonas species) of tomato and pepper causing small, dark, angular or greasy leaf spots and raised scabby spots on fruit. Antibiotics are not a practical field fix; management relies on prevention and limiting spread.",
+   "favoured": "Warm, wet, windy weather. The bacteria spread by splashing water, wind-driven rain, contaminated seed and tools.",
+   "confirm": [
+    "Small dark, greasy-looking spots that look angular because leaf veins limit them, often with a yellow halo.",
+    "Raised, rough scabby spots on fruit.",
+    "Unlike fungal spots, they lack concentric rings or tiny black fruiting specks."
+   ],
+   "cultural": [
+    "Space plants to speed leaf drying.",
+    "Disinfect pruning tools between plants and between rows.",
+    "Keep workers and equipment out of wet fields."
+   ],
+   "options": [
+    "Copper-based bactericides, sometimes combined with mancozeb, are the standard protective option. They reduce spread but will not cure existing spots, and copper-resistant strains exist.",
+    "Apply as a protectant at the first sign or before wet weather, following the label strictly for rate, interval and harvest wait.",
+    "Verify product registration in your country with extension or an agricultural officer."
+   ],
+   "avoid": [
+    "Do not expect spray products to clear existing spots.",
+    "Do not overhead irrigate or work wet plants.",
+    "Do not save seed from affected plants."
+   ],
+   "monitor": [
+    "Inspect new growth and fruit every 3\u20134 days.",
+    "Record how fast new spots appear after wet weather.",
+    "Watch for leaf drop that exposes fruit to sunscald."
+   ],
+   "escalate": [
+    "Spots spread widely despite sanitation and copper protection.",
+    "Many fruit are affected.",
+    "You need confirmation, because a laboratory test can separate bacterial spot from similar conditions."
+   ]
+  },
+  {
+   "id": "powdery_mildew",
+   "name": "Powdery Mildew",
+   "crops": [
+    "cucumber",
+    "squash",
+    "pumpkin",
+    "melon",
+    "pea",
+    "grape",
+    "tomato",
+    "wheat",
+    "barley"
+   ],
+   "symptoms": {
+    "white_powder": 6,
+    "leaf_curling": 1,
+    "leaf_drop": 1
+   },
+   "excludes": [
+    "water_soaked_lesions",
+    "orange_pustules"
+   ],
+   "immediate": [
+    "Remove heavily infected leaves and dispose of them away from the crop.",
+    "Open up the canopy by pruning or thinning for better airflow and light.",
+    "Begin protection while infection is light."
+   ],
+   "prevention": [
+    "Choose resistant or tolerant varieties.",
+    "Plant at recommended spacing and avoid excessive nitrogen.",
+    "Clear crop debris at season end.",
+    "Scout early and regularly in conditions that favour mildew."
+   ],
+   "sources": [
+    {
+     "name": "UC IPM (University of California)",
+     "url": "https://ipm.ucanr.edu"
+    },
+    {
+     "name": "University of Minnesota Extension",
+     "url": "https://extension.umn.edu"
+    }
+   ],
+   "about": "A group of fungal diseases that coat leaf surfaces in white powder. Unlike most leaf diseases it does not need leaf wetness to spread, and it weakens plants by blocking light and draining nutrients.",
+   "favoured": "Warm days, cool nights, moderate humidity and shaded or crowded canopies. Dry weather is not protective.",
+   "confirm": [
+    "White powdery patches that rub off on the finger, usually on the upper leaf surface but sometimes underneath.",
+    "Starts as small circular patches and merges into a continuous coating.",
+    "Orange pustules point to rust and greasy water-soaked patches to downy mildew or blight, not powdery mildew."
+   ],
+   "cultural": [
+    "Avoid excess nitrogen, which produces soft growth that mildew favours.",
+    "Space plants adequately and keep them from shading each other.",
+    "Water at the base. Wetting leaves is not necessary but does not help, and humidity from crowding does."
+   ],
+   "options": [
+    "Sulphur products are widely labelled for powdery mildew. Do not apply in hot weather or to sulphur-sensitive crops, as it can burn leaves; follow label temperature limits.",
+    "Potassium bicarbonate and horticultural or neem-type oils are also used as protectants and eradicants of light infection; check crop-safety instructions.",
+    "Systemic fungicides (e.g. triazoles, strobilurins) may be used for severe cases. Alternate groups to avoid resistance and follow the label."
+   ],
+   "avoid": [
+    "Do not apply sulphur or oils in hot weather or to stressed plants unless the label permits.",
+    "Do not wait for heavy coating; treat early."
+   ],
+   "monitor": [
+    "Check leaf tops and undersides weekly, more often in warm days and cool nights.",
+    "See whether new growth stays clean after treatment.",
+    "Record leaf yellowing or curling, which means heavy infection."
+   ],
+   "escalate": [
+    "The coating covers most leaves despite treatment.",
+    "Fruit or buds are affected.",
+    "You are not sure of the crop-safe product to use."
+   ]
+  },
+  {
+   "id": "rice_blast",
+   "name": "Rice Blast",
+   "crops": [
+    "rice",
+    "paddy"
+   ],
+   "symptoms": {
+    "diamond_lesions": 5,
+    "brown_spots": 2,
+    "rapid_spread_wet_weather": 2,
+    "leaf_drop": 1
+   },
+   "excludes": [
+    "white_powder"
+   ],
+   "immediate": [
+    "Stop or reduce nitrogen top-dressing until advised, since lush growth is more susceptible.",
+    "Maintain even water levels; avoid prolonged drought stress.",
+    "Contact your local agricultural officer promptly, especially if you see neck blast or the crop is near heading."
+   ],
+   "prevention": [
+    "Grow blast-resistant varieties.",
+    "Use clean seed and treat if recommended.",
+    "Apply balanced, split fertiliser.",
+    "Manage straw and remove weedy hosts."
+   ],
+   "sources": [
+    {
+     "name": "IRRI Rice Knowledge Bank",
+     "url": "http://www.knowledgebank.irri.org"
+    }
+   ],
+   "about": "A serious fungal disease of rice (Magnaporthe oryzae) that can attack leaves, nodes and the panicle neck. Neck blast causes the most direct yield loss.",
+   "favoured": "High humidity, long dew periods, cool nights with warm days, heavy nitrogen use, and dense or drought-stressed crops.",
+   "confirm": [
+    "Diamond or spindle-shaped leaf lesions with grey or whitish centres and brown margins.",
+    "Check the neck below the panicle and the nodes: dark, shrivelled tissue means neck or node blast.",
+    "Small brown specks on seedlings can be an early sign."
+   ],
+   "cultural": [
+    "Split nitrogen into smaller applications rather than one large dose.",
+    "Maintain recommended spacing and avoid very dense planting.",
+    "Burn or remove infected straw and stubble only if local guidance supports it."
+   ],
+   "options": [
+    "Fungicides registered for rice blast (for example tricyclazole or strobilurin-type products) are used at key growth stages, typically when leaf blast is rising and again at booting to heading to protect the panicle neck.",
+    "Timing matters more than product choice. Ask your extension office for the stage-specific schedule for your variety and region.",
+    "Follow the label for rate, water management, safety and days before harvest."
+   ],
+   "avoid": [
+    "Do not apply extra nitrogen to 'help it recover'.",
+    "Do not spray after the neck has already died; it will not recover."
+   ],
+   "monitor": [
+    "Check leaves every 3\u20134 days and the neck of panicles from booting onwards.",
+    "Note the proportion of leaves with lesions and whether it is rising.",
+    "Inspect nurseries and neighbouring fields too."
+   ],
+   "escalate": [
+    "Lesions are spreading quickly or are at the neck or nodes.",
+    "The crop is near heading and the disease is already widespread."
+   ]
+  },
+  {
+   "id": "wheat_leaf_rust",
+   "name": "Wheat Leaf Rust",
+   "crops": [
+    "wheat"
+   ],
+   "symptoms": {
+    "orange_pustules": 6,
+    "leaf_drop": 1,
+    "lower_leaves_first": 1
+   },
+   "excludes": [
+    "white_powder",
+    "water_soaked_lesions"
+   ],
+   "immediate": [
+    "Scout the whole field and nearby fields to judge how widespread it is and which leaves are infected.",
+    "Note your crop growth stage and ask a local adviser whether a fungicide is justified.",
+    "Avoid unnecessary movement through the infected crop to limit spore spread on clothing."
+   ],
+   "prevention": [
+    "Grow resistant varieties and avoid a single susceptible variety over large areas.",
+    "Remove volunteer wheat.",
+    "Sow within the recommended window.",
+    "Follow regional rust alerts."
+   ],
+   "sources": [
+    {
+     "name": "CIMMYT",
+     "url": "https://www.cimmyt.org"
+    },
+    {
+     "name": "University of Minnesota Extension",
+     "url": "https://extension.umn.edu"
+    }
+   ],
+   "about": "A fungal rust disease of wheat (Puccinia triticina) that forms orange-brown powdery pustules on leaves. It spreads by wind over long distances and costs yield by reducing green leaf area, especially the flag leaf.",
+   "favoured": "Mild temperatures (about 15\u201325 \u00b0C) with dew or light rain, and rust-susceptible varieties. Early infections multiply fast.",
+   "confirm": [
+    "Round to oval orange-brown pustules that rub off as powder on a finger or cloth.",
+    "Mostly on the upper leaf surface, scattered rather than in stripes (stripe rust forms narrow lines).",
+    "Check the flag leaf and the leaf below it, which matter most for yield."
+   ],
+   "cultural": [
+    "Remove volunteer wheat and grass hosts around the field.",
+    "Avoid excess nitrogen, which increases susceptibility.",
+    "Plan future sowing dates to avoid early, rust-prone stages if your region advises it."
+   ],
+   "options": [
+    "Foliar fungicides from the triazole group (e.g. propiconazole, tebuconazole) or strobilurin mixtures are commonly used to protect the flag leaf. Timing at early infection and flag-leaf emergence is critical.",
+    "Whether to spray depends on variety resistance, growth stage, disease level and expected yield. Ask local extension for your region's threshold.",
+    "Follow the label for rate, safety and harvest interval."
+   ],
+   "avoid": [
+    "Do not spray late in grain fill when little yield can be saved.",
+    "Do not use the same fungicide group repeatedly."
+   ],
+   "monitor": [
+    "Check flag and second leaves every 3\u20135 days.",
+    "Estimate the percentage of leaf area covered.",
+    "Watch weather: mild, damp spells speed up rust."
+   ],
+   "escalate": [
+    "Pustules appear on the flag leaf before flowering.",
+    "You see rust on a resistant variety, which may be a new race."
+   ]
+  },
+  {
+   "id": "northern_leaf_blight",
+   "name": "Northern Corn Leaf Blight",
+   "crops": [
+    "maize",
+    "corn"
+   ],
+   "symptoms": {
+    "cigar_lesions": 6,
+    "brown_spots": 1,
+    "rapid_spread_wet_weather": 2,
+    "lower_leaves_first": 2
+   },
+   "excludes": [
+    "orange_pustules"
+   ],
+   "immediate": [
+    "Scout the ear leaf and the leaves above it; severity there matters most.",
+    "Note the crop growth stage (before or after tasselling).",
+    "Contact your local adviser to decide whether treatment is worth it."
+   ],
+   "prevention": [
+    "Plant resistant hybrids.",
+    "Rotate with non-host crops.",
+    "Manage maize residue.",
+    "Use balanced fertiliser."
+   ],
+   "sources": [
+    {
+     "name": "University of Minnesota Extension",
+     "url": "https://extension.umn.edu"
+    },
+    {
+     "name": "CIMMYT",
+     "url": "https://www.cimmyt.org"
+    }
+   ],
+   "about": "A fungal leaf disease of maize (Exserohilum turcicum) producing long, cigar-shaped grey-green to tan lesions. Losses are highest when lesions reach the leaves near and above the ear before or at silking.",
+   "favoured": "Moderate temperatures (about 18\u201327 \u00b0C), long periods of leaf wetness or heavy dew, susceptible hybrids and maize residue left on the field.",
+   "confirm": [
+    "Long (2.5\u201315 cm) cigar or boat-shaped lesions that start grey-green and turn tan.",
+    "Lesions typically begin on lower leaves and move upward.",
+    "Round, small spots are more likely another disease, and rust pustules are orange and powdery."
+   ],
+   "cultural": [
+    "Reduce residue where practical through tillage or crop rotation.",
+    "Avoid very dense planting that holds humidity in the canopy.",
+    "Balance fertiliser, avoiding excess nitrogen."
+   ],
+   "options": [
+    "Fungicides registered for maize leaf blights, such as mancozeb or strobilurin and triazole mixtures, may be justified when lesions are moving up toward the ear leaf before or around tasselling.",
+    "Economic benefit depends on variety, weather and growth stage. Ask extension for local thresholds.",
+    "Follow label rate, safety and pre-harvest interval."
+   ],
+   "avoid": [
+    "Do not spray late in grain fill or when lesions are only on the lowest leaves, where yield impact is small.",
+    "Do not plant maize after maize in a field with a blight history."
+   ],
+   "monitor": [
+    "Check the ear leaf and above every 4\u20135 days from late vegetative stage.",
+    "Estimate the percentage of leaf area affected.",
+    "Watch weather: warm, wet spells speed it up."
+   ],
+   "escalate": [
+    "Lesions reach the ear leaf well before silking.",
+    "Lesion types do not match the description above."
+   ]
+  }
+ ]
+}

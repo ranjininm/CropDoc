@@ -1,0 +1,14 @@
+{
+ "home":     {"art": "bg_home",     "credit": "Photo: Basile Morin, CC BY-SA 4.0, Wikimedia Commons",
+              "urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Green_rice_sheaves_planted_in_a_paddy_field_with_long_shadows_at_golden_hour_in_Don_Det_Laos.jpg?width=1600"]},
+ "new":      {"art": "bg_diagnose", "credit": "Photo: Bogomil Mihaylov, Unsplash",
+              "urls": ["https://unsplash.com/photos/EPdCJtYPrPE/download?force=true&w=1600"]},
+ "results":  {"art": "bg_clean",    "credit": "Photo: Unsplash",
+              "urls": ["https://unsplash.com/photos/m69UJerRB40/download?force=true&w=1600"]},
+ "plan":     {"art": "bg_clean",    "credit": "Photo: Ivana Cajina, Unsplash",
+              "urls": ["https://unsplash.com/photos/WmsxtMRi44g/download?force=true&w=1600"]},
+ "recovery": {"art": "bg_recovery", "credit": "Photo: Unsplash",
+              "urls": ["https://unsplash.com/photos/ie-1Ta9Cg7M/download?force=true&w=1600"]},
+ "history":  {"art": "bg_recovery", "credit": "Photo: Wikimedia Commons",
+              "urls": ["https://commons.wikimedia.org/wiki/Special:FilePath/Blond_and_green_rice_fields.jpg?width=1600"]}
+}
